@@ -2,6 +2,7 @@
 
 > [!WARNING]
 > **This plugin is deprecated and no longer maintained.** Please switch to [homebridge-loxone-proxy](https://github.com/rudyberends/homebridge-loxone-proxy), which is actively developed and supports more Loxone features.
+
 Homebridge plugin for controlling Loxone.
 
 ❤️ [One-time donation](https://paypal.me/activebyte)
